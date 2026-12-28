@@ -1,0 +1,13 @@
+{
+  "brief": {
+    "goal": "整理图书角的阅读清单",
+    "deliverable": "阅读推荐表",
+    "location": "样例清单",
+    "acceptance": "每本书有一句简介"
+  },
+  "outcome": {
+    "result": "已整理 8 本书的简介。",
+    "verification": "抽查前 2 本。",
+    "next": "核对剩余书目。"
+  }
+}

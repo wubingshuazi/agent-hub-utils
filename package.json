@@ -1,0 +1,25 @@
+{
+  "name": "agent-hub-utils",
+  "version": "0.1.1",
+  "type": "module",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "description": "Offline text and handoff utilities with an in-memory work queue",
+  "exports": "./index.mjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "test": "node --test"
+  },
+  "author": "wubingshuazi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wubingshuazi/agent-hub-utils.git"
+  },
+  "homepage": "https://github.com/wubingshuazi/agent-hub-utils",
+  "bugs": {
+    "url": "https://github.com/wubingshuazi/agent-hub-utils/issues"
+  }
+}
